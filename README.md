@@ -1,7 +1,6 @@
 # When the Seafloor Becomes Mountains
 
 **30DayMapChallenge · Day 15 · Inside Out**  
-Ananda Dewi (Geonoryx)
 
 The default study area covers southern Java and the Java Trench, Indonesia. The map compares original signed seafloor elevation with an artistic sign inversion. A cell at −6,000 m becomes +6,000 m in the inverted view. Both views use the same cell centres and the same 3D vertical axis limits. The exaggeration slider changes only the rendered proportions.
 
