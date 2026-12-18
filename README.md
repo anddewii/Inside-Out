@@ -1,7 +1,6 @@
 # When the Seafloor Becomes Mountains
 
 **30DayMapChallenge 2026 · Day 15 · Inside Out**  
-Ananda Dewi (Geonoryx)
 
 ## [Explore the interactive map ↗](https://anddewii.github.io/Inside-Out/web/static/)
 
