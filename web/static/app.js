@@ -516,7 +516,7 @@ async function start() {
       throw new Error("Add the cross-section controls and panel to index.html.");
     }
 
-    const response = await fetch("/api/terrain", { cache: "no-store" });
+    const response = await fetch("./terrain.json", {cache: "no-store"});
     if (!response.ok) {
       throw new Error(`The data endpoint returned HTTP ${response.status}.`);
     }
